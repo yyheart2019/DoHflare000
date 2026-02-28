@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "dohflare",
+  "name": "dohflare0",
   "main": "src/index.js",
   "compatibility_date": "2026-02-27",
   "observability": {
